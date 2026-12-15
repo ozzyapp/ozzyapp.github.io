@@ -291,3 +291,18 @@ html[data-theme="light"] .ozzy-fab{background:#fffdf8;color:#1c1b19}
 :root:not([data-theme="light"]) .data-card{background:rgba(24,20,18,.68);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-color:rgba(255,255,255,.08)}
 :root:not([data-theme="light"]) .topbar{background:rgba(14,10,8,.42)}
 :root:not([data-theme="light"]) .empty{background:rgba(20,17,15,.55);border-color:rgba(255,255,255,.09)}
+/* v12: filtro por data, status rápido, largura do Kanban, anotações do cliente */
+.task-toolbar{grid-template-columns:minmax(200px,1fr) auto auto auto auto auto}
+.date-filter{display:flex;gap:6px}.date-filter [data-task-datefield]{min-width:128px}.date-filter [data-task-when]{min-width:205px}
+.date-filter select.active{border-color:var(--orange);color:var(--orange)}
+.kcol-size{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:13px;padding:0 4px}
+.kcol-size input{width:90px;accent-color:var(--orange);cursor:ew-resize}
+.kanban{grid-auto-columns:minmax(var(--kcol,250px),1fr)}
+.status-quick{appearance:none;-webkit-appearance:none;border:1px solid var(--border);background:var(--card);color:inherit;font:inherit;font-size:12px;font-weight:600;border-radius:999px;padding:5px 26px 5px 11px;cursor:pointer;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 13px) 50%,calc(100% - 9px) 50%;background-size:4px 4px;background-repeat:no-repeat}
+.status-quick:hover,.status-quick:focus-visible{border-color:var(--orange);outline:none}
+.status-quick.green{color:#3ecf8e}.status-quick.yellow{color:#f5c04a}.status-quick.red{color:#ff6b6b}.status-quick.orange{color:var(--orange)}.status-quick.blue{color:#5aa9ff}
+.status-quick option{color:var(--text,#eee);background:var(--card,#141414)}
+.client-notes textarea{width:100%;min-height:150px;resize:vertical;line-height:1.55;font:inherit}
+.notes-state{color:var(--muted);font-size:12px}
+@media(max-width:980px){.task-toolbar{grid-template-columns:1fr 1fr}.kcol-size{display:none}}
+@media(max-width:650px){.kanban{grid-auto-columns:84vw}}
