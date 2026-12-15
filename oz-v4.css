@@ -293,7 +293,7 @@ html[data-theme="light"] .ozzy-fab{background:#fffdf8;color:#1c1b19}
 :root:not([data-theme="light"]) .empty{background:rgba(20,17,15,.55);border-color:rgba(255,255,255,.09)}
 /* v12: filtro por data, status rápido, largura do Kanban, anotações do cliente */
 .task-toolbar{grid-template-columns:minmax(200px,1fr) auto auto auto auto auto}
-.date-filter{display:flex;gap:6px}.date-filter [data-task-datefield]{min-width:128px}.date-filter [data-task-when]{min-width:205px}
+.date-filter{display:flex;gap:6px}.date-filter [data-task-when]{min-width:205px}
 .date-filter select.active{border-color:var(--orange);color:var(--orange)}
 .kcol-size{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:13px;padding:0 4px}
 .kcol-size input{width:90px;accent-color:var(--orange);cursor:ew-resize}
